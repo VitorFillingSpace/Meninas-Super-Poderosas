@@ -1,0 +1,162 @@
+@import url('https://fonts.cdnfonts.com/css/clouds-2');/*Fonte titulo*/
+@import url('https://fonts.cdnfonts.com/css/volunmo');
+/*fonte card*/
+/*config básica*/
+*{
+    box-sizing: border-box; 
+    margin: 0%; 
+    padding: 0%; 
+    }
+    h1{
+        font-family: 'Clouds', sans-serif; 
+        color: white;
+        text-align: left;
+    } 
+    header{
+        padding: 20px; 
+        background-image: url(./Imagens/Céu\ limpo.jpg);
+        background-position: 50%;
+        background-position: contain;
+        background-repeat: no-repeat;
+    }  
+    nav a{
+        text-decoration: none; 
+        color: white; 
+        display: inline-block;
+        margin: 40px; 
+        padding: 10px 20px;
+        background-color: rgb(219, 125, 114);
+        border-radius: 10px;
+    }
+    nav a:hover{ 
+        background-color: rgb(255, 215, 212);
+        font-size: 15px;
+       }
+    body{
+    text-align: center; 
+    background: #2A9BDC;
+    background-color: rgb(199, 124, 124); 
+    }
+    /*customização da seçaõ de personagens*/
+   #todos{
+        background-color: rgb(248, 181, 173);
+        padding: 50px 20px;
+    }
+    #todos h2{
+        font-size: bolder;
+        margin-bottom: 30px; ;
+        text-align: center;
+        font-family:  'volunmo', sans-serif;
+    }
+    .container-personagens{
+        display: flex; /*ativa o flexbox*/
+        flex-wrap: wrap;/*faz com que os itens quebrem na página*/
+        justify-content: center; /*alinhamento de itens no eixo principal*/
+        align-items: stretch; /*alinha os itens na mesma altura, alterando o tamanho do container*/
+        gap: 30px; /*espaçamento de itens dentro do container*/
+    }
+    /*customização de cards*/
+    .item{
+        width: 250px;
+        background-color: rgb(255, 111, 95);
+        border-radius: 10px;
+        padding: 20px;
+
+
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    /*alteração das imagens dos cards*/
+    .item img{
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        border-radius: 15px;
+    }
+    .item:active{
+background-image: url(Imagens/Fundo\ de\ corações.gif); 
+object-fit: contain;
+background-repeat: no-repeat;
+background-position: 50%;
+
+    }
+    .item:hover{
+    transform: translatey(10px);
+    transition: 0.3s;
+    box-shadow: 0 0 20px black;
+    }
+    .item p{
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+    .item h3{
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+    .tags{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 25px;
+        justify-content: center;
+
+    }
+    footer{
+            display: flex;
+            background-color:rgb(243, 170, 162);
+            justify-content: flex-end;
+            align-items: end;
+            height: 45px;
+        }
+        .tag{
+            color: rgb(95, 98, 100);
+            padding: 8px 14px;
+            border-radius: 5px;
+            font-size: 15px;
+            font-weight: bold;
+            display: inline-block;
+        }
+        .lider{
+            background-color: rgb(219, 63, 63);
+        }
+        .pragmatica{
+            background-color: palevioletred;
+        }
+        .doce{
+            background-color: lightblue;
+        }
+        .inocente{
+            background-color: white;
+        }
+        .reativa{
+            background-color: lightgreen;
+        }
+        .vilao{
+            background-color: black;
+        }
+        .ingenuo{
+            background-color: rgb(168, 87, 168);
+        }
+        .infantil{
+            background-color: rgb(241, 241, 94);
+        }
+        .genio{
+            background-color: rgb(9, 94, 9);
+        }
+        .mimada{
+            background-color: rgb(226, 104, 59);
+        }
+        .diabolico{
+            background-color: red;
+        }
+        /*Media Query*/
+
+        @media (max-width:600px){
+            #todos h2{
+                font-size: 60px;
+            }
+            .item{
+                width: 100%;
+                max-width: 320px;
+            }
+        }

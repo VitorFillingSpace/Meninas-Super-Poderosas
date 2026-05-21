@@ -1,0 +1,93 @@
+@import url('https://fonts.cdnfonts.com/css/clouds-2');/*Fonte titulo*/
+@import url('https://fonts.cdnfonts.com/css/volunmo');
+/*fonte card*/
+
+/*Reset básico*/
+*{
+box-sizing: border-box; /*modo de trabalho com caixas*/
+margin: 0%; /*zera espaçamento externo*/
+padding: 0%; /*zera espaçamento interno*/
+}
+h1{
+    font-family: 'Clouds', sans-serif; /*fonte usada no título*/
+    color: white;/*cor da fonte*/
+    text-align: left;
+}
+body{
+text-align: center; /*centraliza o texto*/
+background: #2A9BDC; /*cor usada para fundo de página (teste)*/
+background: linear-gradient(90deg, rgba(42, 155, 220, 1) 0%, rgba(230, 109, 109, 1) 50%, rgba(130, 245, 128, 1) 100%);/*cor final usada no fundo*/
+}
+header{
+    padding: 20px; /*espaçamento inetrno*/
+    background-image: url(./Imagens/Céu\ limpo.jpg);
+    background-position: 50%;
+    background-position: contain;
+    background-repeat: no-repeat;
+}
+nav a{
+    text-decoration: none; /*tira a decoração do nome, no caso usado para tirar a linha irritante abaixo do link*/
+    color: white; /*link na cor branca*/
+    display: inline-block; /*ativa o display e deixa os itens lado a lado*/
+    margin: 40px; /*espaçamento externo*/
+    padding: 10px 20px;/*espaçamento interno*/
+    background-color: rgb(248, 181, 173);/*caixa ao redor dos links de navegação colorida*/
+    border-radius: 10px;/*altera a borda, deixando arredondada*/
+}
+nav a:hover{ /*hover é usado quando queremos estlizar algo quando o mouse passar por cima como interação*/
+ background-color: rgb(255, 215, 212);/*cor de caixa alterada para um tom mais claro quando houver interação*/
+ font-size: 15px;/*tamanho da fonte*/
+}
+.card{ /*article dos cards dos personagens*/
+    display: inline-block;/*ativa o modelo de blocos e os faz trabalhar em linha*/
+    width: 250px;/*tamanho*/
+    margin: 15px;/*espaçamento externo*/
+    padding: 10px;/*espaçamento interno*/
+    background-color: rgb(243, 170, 162);/*cor de fundo*/
+    border-radius: 10px;/*altera a borda, a deixando mais arredondada nas pontas*/
+    font-family: 'volunmo', sans-serif;
+    font-size: 20px;         
+}
+.card img{ /*usado para alterar imagens dos cards*/
+    width: 100%; /*altura*/
+    height: 200px; /*tamanho*/
+    border-radius: 10px;/**/
+    object-fit: cover; /*altera a imagem sem deformar ela*/
+}
+#personagens{/*usado para colocar imagem de fundo*/
+    background-image: url(./Imagens/Fundo\ de\ corações.gif);
+    background-size: contain;
+    background-position: center;
+    /*altera o tamanho da imagem usando background-size = cover ou contain*/
+    /*não repetir a imagem várias vezes usando o background-repeat/no-repeat*/
+    /*altera a posição da imagem usando o background-position center*/
+}
+#seção-temporadas{/*section de temporadas*/
+    margin: 30px;/*espaçamento externo*/
+    background-color: rgb(243, 170, 162);/*cor de fundo*/
+    padding: 15px;/*espaçamento interno*/
+}
+.temporadas{/*alteraão do card de temporadas*/
+    display: inline-block;/*comportamento de bloco, alinhando eles lado a lado*/
+    width: 350px;/* altera o tamanho*/
+    height: auto;/*altera a altura*/
+    border-radius: 10px;/*altera borda, arredondando*/
+    padding-top: 20px;/*espaçamento interno*/
+    background-color: white;/*define cor de fundo*/
+}
+    .temporadas img{ /*customização de imagens  no card de temporadas*/
+        width: 100%;/*altera o tamanho*/
+        border-radius: 10px;/*atera a borda, arredondando*/
+        margin: 20px;/*espaçamento externo*/
+        height: 200px;/*altera a altura*/
+        margin: auto;/*espaçamento externo de acordo com o conteúdo*/
+        padding: 8px;
+        object-fit: cover;
+    }
+    footer{
+        display: flex;/*comportamento flexivel dos conteúdos*/
+        background-color:rgb(243, 170, 162);/*define cor de fundo*/
+        justify-content: flex-end;/*alinha o conteúdo no canto esquedo da tela*/
+        align-items: end;/*alinhao conteúdo no final da página*/
+        height: 45px;/*altera altura*/
+    }
